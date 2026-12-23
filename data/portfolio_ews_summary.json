@@ -1,0 +1,161 @@
+{
+  "as_of_date": "2026-12-31",
+  "seed": 42,
+  "total_loans": 4000,
+  "total_outstanding_inr": 27585557125.13,
+  "total_exposure_cr": 2758.56,
+  "portfolio_sma0_pct": 1.7,
+  "portfolio_par30_pct": 1.5,
+  "portfolio_par90_pct": 0.89,
+  "by_product": [
+    {
+      "product_line": "Retail_2W",
+      "loan_count": 1000,
+      "outstanding_principal_inr": 47653936.83,
+      "exposure_cr": 4.77,
+      "sma0_pct": 3.64,
+      "par30_pct": 4.48,
+      "par90_pct": 2.37,
+      "avg_ews_score": 24.05,
+      "green_pct": 87.9,
+      "amber_pct": 7.1,
+      "red_pct": 5.0
+    },
+    {
+      "product_line": "Retail_PL",
+      "loan_count": 1000,
+      "outstanding_principal_inr": 350127569.66,
+      "exposure_cr": 35.01,
+      "sma0_pct": 2.24,
+      "par30_pct": 6.41,
+      "par90_pct": 4.39,
+      "avg_ews_score": 17.12,
+      "green_pct": 90.1,
+      "amber_pct": 3.7,
+      "red_pct": 6.2
+    },
+    {
+      "product_line": "SME_Secured",
+      "loan_count": 1000,
+      "outstanding_principal_inr": 10009218370.89,
+      "exposure_cr": 1000.92,
+      "sma0_pct": 2.87,
+      "par30_pct": 2.11,
+      "par90_pct": 1.22,
+      "avg_ews_score": 15.42,
+      "green_pct": 94.6,
+      "amber_pct": 3.4,
+      "red_pct": 2.0
+    },
+    {
+      "product_line": "Wholesale_NBFC",
+      "loan_count": 1000,
+      "outstanding_principal_inr": 17178557247.75,
+      "exposure_cr": 1717.86,
+      "sma0_pct": 1.0,
+      "par30_pct": 1.03,
+      "par90_pct": 0.62,
+      "avg_ews_score": 17.11,
+      "green_pct": 97.4,
+      "amber_pct": 1.7,
+      "red_pct": 0.9
+    }
+  ],
+  "ews_tier_totals": {
+    "GREEN": {
+      "loan_count": 3700,
+      "exposure_inr": 26520120607.61
+    },
+    "AMBER": {
+      "loan_count": 159,
+      "exposure_inr": 636943824.82
+    },
+    "RED": {
+      "loan_count": 141,
+      "exposure_inr": 428492692.7
+    }
+  },
+  "overall_roll_rate_matrix": [
+    {
+      "scope": "ALL_PORTFOLIO",
+      "from_state": "Current",
+      "prior_count": 3753,
+      "prior_exposure_inr": 26672627774.59,
+      "to_Current": 0.98561151,
+      "to_SMA-0": 0.01225686,
+      "to_SMA-1": 0.00079936,
+      "to_SMA-2": 0.00133227,
+      "to_NPA": 0.0,
+      "row_sum": 1.0,
+      "cure_rate": 0.0,
+      "roll_forward_rate": 0.014388,
+      "is_fallback_prior": "False"
+    },
+    {
+      "scope": "ALL_PORTFOLIO",
+      "from_state": "SMA-0",
+      "prior_count": 102,
+      "prior_exposure_inr": 515000235.68,
+      "to_Current": 0.45098039,
+      "to_SMA-0": 0.42156863,
+      "to_SMA-1": 0.11764706,
+      "to_SMA-2": 0.00980392,
+      "to_NPA": 0.0,
+      "row_sum": 1.0,
+      "cure_rate": 0.45098,
+      "roll_forward_rate": 0.127451,
+      "is_fallback_prior": "False"
+    },
+    {
+      "scope": "ALL_PORTFOLIO",
+      "from_state": "SMA-1",
+      "prior_count": 43,
+      "prior_exposure_inr": 90724831.57,
+      "to_Current": 0.20930233,
+      "to_SMA-0": 0.23255814,
+      "to_SMA-1": 0.1627907,
+      "to_SMA-2": 0.23255814,
+      "to_NPA": 0.1627907,
+      "row_sum": 1.0,
+      "cure_rate": 0.44186,
+      "roll_forward_rate": 0.395349,
+      "is_fallback_prior": "False"
+    },
+    {
+      "scope": "ALL_PORTFOLIO",
+      "from_state": "SMA-2",
+      "prior_count": 24,
+      "prior_exposure_inr": 113571391.93,
+      "to_Current": 0.08333333,
+      "to_SMA-0": 0.0,
+      "to_SMA-1": 0.125,
+      "to_SMA-2": 0.375,
+      "to_NPA": 0.41666667,
+      "row_sum": 1.0,
+      "cure_rate": 0.208333,
+      "roll_forward_rate": 0.416667,
+      "is_fallback_prior": "False"
+    },
+    {
+      "scope": "ALL_PORTFOLIO",
+      "from_state": "NPA",
+      "prior_count": 78,
+      "prior_exposure_inr": 193632891.36,
+      "to_Current": 0.02564103,
+      "to_SMA-0": 0.03846154,
+      "to_SMA-1": 0.05128205,
+      "to_SMA-2": 0.03846154,
+      "to_NPA": 0.84615385,
+      "row_sum": 1.0,
+      "cure_rate": 0.153846,
+      "roll_forward_rate": 0.0,
+      "is_fallback_prior": "False"
+    }
+  ],
+  "vintage_points_count": 132,
+  "generated_charts": [
+    "docs/assets/vintage_par30_curves.png",
+    "docs/assets/ews_tier_and_roll_rate.png"
+  ],
+  "chart_notice": null
+}
