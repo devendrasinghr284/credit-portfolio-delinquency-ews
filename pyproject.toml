@@ -1,0 +1,26 @@
+[project]
+name = "credit-portfolio-delinquency-ews"
+version = "1.0.0"
+description = "Credit Portfolio & Delinquency Analytics (EWS & Underwriting Engine) covering RBI SMA/NPA classification, multi-cohort vintage curves, row-normalized roll-rate matrices, and GREEN/AMBER/RED underwriting policy exports."
+readme = "README.md"
+requires-python = ">=3.11"
+authors = [
+    { name = "Devendra Singh Rajawat", email = "devendrasinghr284@users.noreply.github.com" },
+]
+license = { text = "MIT" }
+dependencies = []
+
+[project.optional-dependencies]
+viz = [
+    "matplotlib>=3.8.0",
+]
+dev = [
+    "pytest>=8.0.0",
+]
+
+[project.scripts]
+portfolio-ews = "src.portfolio_ews:main"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
